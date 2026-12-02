@@ -32,8 +32,9 @@ shared types module; it adds provenance and review metadata to each field value.
 In the dev harness, `extractResumeText(file)` sends one request to
 `/api/profile/suggest/extract-text`. After that returns, the harness passes the
 text to the internal async `extractProfileFields(text)` function. The result is
-shown in an editable review step where the user can include or exclude each
-suggestion and save selected values to the local dev-session mock. No
+shown as profile-fields JSON below the résumé text and in an editable review
+step where the user can include or exclude each suggestion and save selected
+values to the local dev-session mock. No
 profile-save API or persistent storage is connected. Pasted biography and
 credit-list text is also passed through the internal extractor. There is no
 second API request for profile extraction. The function can later be extended

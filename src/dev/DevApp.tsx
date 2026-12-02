@@ -131,10 +131,7 @@ export function DevApp() {
                 Résumé text · {received.resume.kind.toUpperCase()} · {received.resume.charCount.toLocaleString()} chars
                 {received.resume.truncated && ' · truncated'}
               </h3>
-              <details className="review-source">
-                <summary>Show source text</summary>
-                <pre className="dev-pre">{received.resume.text}</pre>
-              </details>
+              <pre className="dev-pre">{received.resume.text}</pre>
             </>
           )}
           {(received.submission.bioText || received.submission.creditListText) && (
@@ -144,6 +141,8 @@ export function DevApp() {
               {received.submission.creditListText && <pre className="dev-pre">{received.submission.creditListText}</pre>}
             </details>
           )}
+          <h3 className="dev-h3">Extracted profile fields JSON (before review)</h3>
+          <pre className="dev-pre">{JSON.stringify(received.profileFields, null, 2)}</pre>
         </section>
       )}
     </main>
