@@ -1,13 +1,15 @@
 import { useEffect, useState } from 'react';
 import type { MockProfileFixture } from '../../mocks/types';
 import { extractResumeText } from '../components/profile/suggest/api';
+import { extractProfileFields } from '../components/profile/suggest/extractProfileFields';
 import { PopulateProfile } from '../components/profile/suggest/PopulateProfile';
 import type { PopulateSubmission } from '../components/profile/suggest/PopulateProfile';
-import type { ExtractTextResponse } from '../components/profile/suggest/types';
+import type { ExtractedProfileFields, ExtractTextResponse } from '../components/profile/suggest/types';
 
 interface Received {
   submission: Omit<PopulateSubmission, 'resumeFile'> & { resumeFile: string | null };
   resume: ExtractTextResponse | null;
+  profileFields: ExtractedProfileFields | null;
 }
 
 type Key = MockProfileFixture['key'];
@@ -24,7 +26,8 @@ export function DevApp() {
 
   const handleSubmit = async (submission: PopulateSubmission) => {
     const resume = submission.resumeFile ? await extractResumeText(submission.resumeFile) : null;
-    setReceived({ submission: { ...submission, resumeFile: submission.resumeFile?.name ?? null }, resume });
+    const profileFields = resume ? await extractProfileFields(resume.text) : null;
+    setReceived({ submission: { ...submission, resumeFile: submission.resumeFile?.name ?? null }, resume, profileFields });
   };
 
   useEffect(() => {
@@ -89,6 +92,8 @@ export function DevApp() {
                 {received.resume.truncated && ' · truncated'}
               </h3>
               <pre className="dev-pre">{received.resume.text}</pre>
+              <h3 className="dev-h3">Extracted profile fields (rule-based)</h3>
+              <pre className="dev-pre">{JSON.stringify(received.profileFields, null, 2)}</pre>
             </>
           )}
         </section>

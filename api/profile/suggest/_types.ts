@@ -92,6 +92,23 @@ export interface SuggestionValueMap {
   awards: AwardValue;
 }
 
+/** One extracted field value, optionally marked for human confirmation. */
+export interface ExtractedProfileFieldItem<V> {
+  value: V;
+  needsConfirmation?: boolean;
+}
+
+/**
+ * Field-keyed extraction result matching the labeled examples' `expected` shape.
+ * Every field is present; single-value fields contain zero or one item.
+ * The examples' reviewer-only `note` annotations are not part of this type.
+ */
+export type ExtractedProfileFields = {
+  [F in SuggestionField]: F extends (typeof SINGLE_VALUE_FIELDS)[number]
+    ? [] | [ExtractedProfileFieldItem<SuggestionValueMap[F]>]
+    : ExtractedProfileFieldItem<SuggestionValueMap[F]>[];
+};
+
 interface SuggestionBase<F extends SuggestionField> {
   /** Stable within a review session; see suggestionKey() for de-duplication across runs. */
   id: string;
