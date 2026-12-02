@@ -435,3 +435,8 @@ export async function extractProfileFields(text: string): Promise<ExtractedProfi
   fields.representation = parseRepresentation(sections);
   return fields;
 }
+
+/** Placeholder for future model-backed extraction; the dev harness still uses extractProfileFields. */
+export async function extractProfileFieldsWithModel(_text: string): Promise<ExtractedProfileFields> {
+  throw new Error('Model-backed profile extraction is not implemented.');
+}

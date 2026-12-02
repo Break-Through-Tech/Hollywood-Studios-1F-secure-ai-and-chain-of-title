@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { extractProfileFields } from '../../../../src/components/profile/suggest/extractProfileFields';
+import { extractProfileFields, extractProfileFieldsWithModel } from '../../../../src/components/profile/suggest/extractProfileFields';
 import { loadEvalCases } from '../../../../scripts/eval/gold.js';
 
 const resumeCases = loadEvalCases().filter(item => item.texts.resume);
@@ -21,5 +21,10 @@ describe('extractProfileFields', () => {
     const result = await extractProfileFields('');
     expect(Object.keys(result).sort()).toEqual([...fields].sort());
     for (const field of fields) expect(result[field]).toEqual([]);
+  });
+
+  it('fails explicitly until model-backed extraction is implemented', async () => {
+    await expect(extractProfileFieldsWithModel('resume text'))
+      .rejects.toThrow('Model-backed profile extraction is not implemented.');
   });
 });

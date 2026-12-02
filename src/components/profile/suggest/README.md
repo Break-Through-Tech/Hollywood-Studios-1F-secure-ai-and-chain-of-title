@@ -31,7 +31,18 @@ shared types module; it adds provenance and review metadata to each field value.
 
 In the dev harness, `extractResumeText(file)` sends one request to
 `/api/profile/suggest/extract-text`. After that returns, the harness passes the
-text to the internal async `extractProfileFields(text)` function and displays
-both the text and the rule-based field JSON. There is no second API request for
-profile extraction. The function can later be extended to call an LLM service;
-no LLM call is currently implemented.
+text to the internal async `extractProfileFields(text)` function. The result is
+shown in an editable review step where the user can include or exclude each
+suggestion and save selected values to the local dev-session mock. No
+profile-save API or persistent storage is connected. Pasted biography and
+credit-list text is also passed through the internal extractor. There is no
+second API request for profile extraction. The function can later be extended
+to call an LLM service; no LLM call is currently implemented.
+
+`extractProfileFieldsWithModel(text)` is a separate placeholder for that future
+work. It currently rejects with a not-implemented error and is not used by the
+dev harness.
+
+Run `npm run eval:extractor` to score the current rule-based extractor against
+the checked-in evaluation cases. `npm run eval -- <predictions-file>` scores
+an external predictions file using the same evaluator.

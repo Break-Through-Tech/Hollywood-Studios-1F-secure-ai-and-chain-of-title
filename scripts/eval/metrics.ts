@@ -50,7 +50,7 @@ export function evaluate(cases: EvalCase[], predictions: Predictions) {
       totals[field].tp += counts.tp; totals[field].fp += counts.fp; totals[field].fn += counts.fn;
       return [field, metrics(counts)];
     }));
-    return { id: gold.id, fields };
+    return { id: gold.id, tags: gold.tags, notes: gold.notes, fields };
   });
   const overall = Object.values(totals).reduce((a, b) => ({ tp: a.tp + b.tp, fp: a.fp + b.fp, fn: a.fn + b.fn }), { tp: 0, fp: 0, fn: 0 });
   return {

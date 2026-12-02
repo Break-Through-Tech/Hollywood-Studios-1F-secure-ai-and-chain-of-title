@@ -12,13 +12,14 @@ it('preserves role, year and media distinctions', () => {
   for (const change of [{ role: 'Executive Producer' }, { year: 2021 }, { work_type: 'TV' }])
     expect(compareValues([credit], [{ ...credit, ...change }])).toEqual({ tp: 0, fp: 1, fn: 1 });
 });
-it('reports partial coverage and missing fields', () => {
+it('reports partial coverage, missing values, tags, and notes', () => {
   const cases = loadEvalCases();
   const result = evaluate(cases, { [cases[0].gold.id]: {} });
   expect(result.coverage.evaluated).toBe(1);
   expect(result.coverage.total).toBe(30);
   expect(result.overall.fn).toBe(Object.values(cases[0].gold.expected).flat().length);
   expect(result.overall.f1).toBe(0);
+  expect(result.perCase[0]).toMatchObject({ tags: cases[0].gold.tags, notes: cases[0].gold.notes });
   expect(evaluate(cases, {}).coverage.evaluated).toBe(0);
 });
 it('evaluates all gold-derived fixtures perfectly (not model performance)', () => {

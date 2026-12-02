@@ -5,11 +5,13 @@ import { extractProfileFields } from '../components/profile/suggest/extractProfi
 import { PopulateProfile } from '../components/profile/suggest/PopulateProfile';
 import type { PopulateSubmission } from '../components/profile/suggest/PopulateProfile';
 import type { ExtractedProfileFields, ExtractTextResponse } from '../components/profile/suggest/types';
+import { SuggestionReview } from './SuggestionReview';
 
 interface Received {
+  id: number;
   submission: Omit<PopulateSubmission, 'resumeFile'> & { resumeFile: string | null };
   resume: ExtractTextResponse | null;
-  profileFields: ExtractedProfileFields | null;
+  profileFields: ExtractedProfileFields;
 }
 
 type Key = MockProfileFixture['key'];
@@ -23,11 +25,35 @@ export function DevApp() {
   const [fixture, setFixture] = useState<MockProfileFixture | null>(null);
   const [error, setError] = useState('');
   const [received, setReceived] = useState<Received | null>(null);
+  const [savedFields, setSavedFields] = useState<ExtractedProfileFields | null>(null);
+  const [reviewId, setReviewId] = useState(0);
 
   const handleSubmit = async (submission: PopulateSubmission) => {
-    const resume = submission.resumeFile ? await extractResumeText(submission.resumeFile) : null;
-    const profileFields = resume ? await extractProfileFields(resume.text) : null;
-    setReceived({ submission: { ...submission, resumeFile: submission.resumeFile?.name ?? null }, resume, profileFields });
+    const [resume, bioFields, creditFields] = await Promise.all([
+      submission.resumeFile ? extractResumeText(submission.resumeFile) : null,
+      submission.bioText ? extractProfileFields(`PROFILE\n${submission.bioText}`) : null,
+      submission.creditListText ? extractProfileFields(`CREDITS\n${submission.creditListText}`) : null,
+    ]);
+    const resumeFields = resume ? await extractProfileFields(resume.text) : null;
+    const profileFields: ExtractedProfileFields = {
+      bio: bioFields?.bio.length ? bioFields.bio : resumeFields?.bio ?? [],
+      headline: resumeFields?.headline ?? [],
+      location: resumeFields?.location ?? [],
+      experience: [...(resumeFields?.experience ?? []), ...(bioFields?.experience ?? []), ...(creditFields?.experience ?? [])],
+      skills: [...(resumeFields?.skills ?? []), ...(bioFields?.skills ?? []), ...(creditFields?.skills ?? [])],
+      credits: [...(resumeFields?.credits ?? []), ...(bioFields?.credits ?? []), ...(creditFields?.credits ?? [])],
+      representation: [...(resumeFields?.representation ?? []), ...(bioFields?.representation ?? []), ...(creditFields?.representation ?? [])],
+      awards: [...(resumeFields?.awards ?? []), ...(bioFields?.awards ?? []), ...(creditFields?.awards ?? [])],
+    };
+    const nextReviewId = reviewId + 1;
+    setReviewId(nextReviewId);
+    setReceived({
+      id: nextReviewId,
+      submission: { ...submission, resumeFile: submission.resumeFile?.name ?? null },
+      resume,
+      profileFields,
+    });
+    setSavedFields(null);
   };
 
   useEffect(() => {
@@ -83,18 +109,40 @@ export function DevApp() {
 
       {received && (
         <section className="dev-card">
-          <h2 className="dev-h2">Received by the next step (Task 5 will turn this into suggestions)</h2>
-          <pre className="dev-pre">{JSON.stringify(received.submission, null, 2)}</pre>
+          <h2 className="dev-h2">Review submitted profile suggestions</h2>
+          <p className="dev-muted">
+            Suggestions were extracted from the submitted materials. Review and edit them before saving.
+            Saving here is local to this dev session; no profile-save API is connected.
+          </p>
+          {savedFields ? (
+            <>
+              <p className="review-saved" role="status">
+                Saved {Object.values(savedFields).reduce((count, values) => count + values.length, 0)} suggestion(s) in this dev harness session.
+              </p>
+              <h3 className="dev-h3">Saved profile fields</h3>
+              <pre className="dev-pre">{JSON.stringify(savedFields, null, 2)}</pre>
+            </>
+          ) : (
+            <SuggestionReview key={received.id} fields={received.profileFields} onSave={setSavedFields} />
+          )}
           {received.resume && (
             <>
               <h3 className="dev-h3">
                 Résumé text · {received.resume.kind.toUpperCase()} · {received.resume.charCount.toLocaleString()} chars
                 {received.resume.truncated && ' · truncated'}
               </h3>
-              <pre className="dev-pre">{received.resume.text}</pre>
-              <h3 className="dev-h3">Extracted profile fields (rule-based)</h3>
-              <pre className="dev-pre">{JSON.stringify(received.profileFields, null, 2)}</pre>
+              <details className="review-source">
+                <summary>Show source text</summary>
+                <pre className="dev-pre">{received.resume.text}</pre>
+              </details>
             </>
+          )}
+          {(received.submission.bioText || received.submission.creditListText) && (
+            <details className="review-source">
+              <summary>Show pasted source material</summary>
+              {received.submission.bioText && <pre className="dev-pre">{received.submission.bioText}</pre>}
+              {received.submission.creditListText && <pre className="dev-pre">{received.submission.creditListText}</pre>}
+            </details>
           )}
         </section>
       )}

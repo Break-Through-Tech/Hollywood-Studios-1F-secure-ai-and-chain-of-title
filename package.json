@@ -9,8 +9,9 @@
     "typecheck": "tsc -b && tsc -p tsconfig.api.json",
     "test": "vitest run",
     "test:watch": "vitest",
-    "preview": "vite preview",
-    "eval": "node --experimental-strip-types scripts/eval/run.ts"
+    "eval": "node --experimental-strip-types scripts/eval/run.ts",
+    "eval:extractor": "node --experimental-strip-types scripts/eval/evaluate-extractor.ts",
+    "preview": "vite preview"
   },
   "dependencies": {
     "mammoth": "^1.13.0",
