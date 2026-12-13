@@ -1,0 +1,229 @@
+{
+  "cases": 30,
+  "inputFiles": 32,
+  "expectedEntries": 212,
+  "formats": {
+    "bio": 17,
+    "resume": 5,
+    "bio + creditList": 2,
+    "creditList": 6
+  },
+  "expected": {
+    "bio": 22,
+    "headline": 5,
+    "location": 17,
+    "experience": 14,
+    "skills": 20,
+    "credits": 122,
+    "representation": 6,
+    "awards": 6
+  },
+  "tags": {
+    "bio-only": 17,
+    "third-person": 1,
+    "empty-profile-use-case": 1,
+    "award-missing-year": 2,
+    "experience-no-dates": 1,
+    "first-person": 2,
+    "missing-year": 6,
+    "resume": 5,
+    "producer-vs-ep": 8,
+    "experience-dates": 3,
+    "skills-list": 4,
+    "bio+credit-list": 2,
+    "dedupe-across-inputs": 2,
+    "acting-character-names": 4,
+    "year-range": 1,
+    "remake-same-title": 2,
+    "tv-vs-film": 5,
+    "location-trap": 3,
+    "credit-list-only": 6,
+    "same-title-multiple-roles": 3,
+    "stage-exclusion": 1,
+    "crew-department": 4,
+    "music-video": 2,
+    "short": 2,
+    "web-series": 1,
+    "location-ambiguous": 2,
+    "awards": 2,
+    "won-vs-nominated": 2,
+    "representation": 3,
+    "hallucination-trap": 4,
+    "upcoming-projects": 1,
+    "implied-role": 2,
+    "voice": 2,
+    "sparse": 1,
+    "no-credits": 1,
+    "non-ascii": 1,
+    "table-format": 1,
+    "conflict": 1,
+    "abbreviations": 1,
+    "other-peoples-credits": 1,
+    "uncredited": 1,
+    "populated-profile-use-case": 1
+  },
+  "groups": [
+    {
+      "format": "bio",
+      "cases": 17,
+      "tp": 16,
+      "fp": 1,
+      "fn": 82,
+      "precision": 0.9411764705882353,
+      "recall": 0.16326530612244897,
+      "f1": 0.2782608695652174
+    },
+    {
+      "format": "resume",
+      "cases": 5,
+      "tp": 63,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "format": "bio + creditList",
+      "cases": 2,
+      "tp": 2,
+      "fp": 10,
+      "fn": 11,
+      "precision": 0.16666666666666666,
+      "recall": 0.15384615384615385,
+      "f1": 0.16
+    },
+    {
+      "format": "creditList",
+      "cases": 6,
+      "tp": 1,
+      "fp": 32,
+      "fn": 37,
+      "precision": 0.030303030303030304,
+      "recall": 0.02631578947368421,
+      "f1": 0.028169014084507043
+    }
+  ],
+  "creditsPerCase": [
+    {
+      "id": "01-director-empty-profile",
+      "entries": 3
+    },
+    {
+      "id": "02-writer-first-person-missing-years",
+      "entries": 4
+    },
+    {
+      "id": "03-producer-resume-ep-vs-producer",
+      "entries": 5
+    },
+    {
+      "id": "04-actor-bio-plus-credit-list",
+      "entries": 7
+    },
+    {
+      "id": "05-remake-same-title",
+      "entries": 3
+    },
+    {
+      "id": "06-tv-vs-film-same-title",
+      "entries": 5
+    },
+    {
+      "id": "07-imdb-style-credit-list",
+      "entries": 7
+    },
+    {
+      "id": "08-actor-stage-credits-excluded",
+      "entries": 2
+    },
+    {
+      "id": "09-cinematographer-resume",
+      "entries": 5
+    },
+    {
+      "id": "10-editor-linkedin-about",
+      "entries": 3
+    },
+    {
+      "id": "11-composer-awards-representation",
+      "entries": 4
+    },
+    {
+      "id": "12-producer-tiers",
+      "entries": 7
+    },
+    {
+      "id": "13-admired-films-trap",
+      "entries": 3
+    },
+    {
+      "id": "14-upcoming-projects",
+      "entries": 3
+    },
+    {
+      "id": "15-actor-resume-representation",
+      "entries": 5
+    },
+    {
+      "id": "16-awards-selection-vs-nomination",
+      "entries": 3
+    },
+    {
+      "id": "17-sparse-input",
+      "entries": 0
+    },
+    {
+      "id": "18-linkedin-export-experience",
+      "entries": 0
+    },
+    {
+      "id": "19-born-vs-lives",
+      "entries": 4
+    },
+    {
+      "id": "20-accents-international",
+      "entries": 3
+    },
+    {
+      "id": "21-multihyphenate-same-title",
+      "entries": 8
+    },
+    {
+      "id": "22-tv-episodes-and-tv-movie",
+      "entries": 4
+    },
+    {
+      "id": "23-tabular-credit-list",
+      "entries": 6
+    },
+    {
+      "id": "24-casting-resume-affiliations",
+      "entries": 3
+    },
+    {
+      "id": "25-conflicting-years",
+      "entries": 3
+    },
+    {
+      "id": "26-abbreviated-roles",
+      "entries": 6
+    },
+    {
+      "id": "27-press-kit-other-peoples-credits",
+      "entries": 3
+    },
+    {
+      "id": "28-shorts-student-music-videos",
+      "entries": 4
+    },
+    {
+      "id": "29-voice-and-uncredited",
+      "entries": 4
+    },
+    {
+      "id": "30-populated-profile-gap-fill",
+      "entries": 5
+    }
+  ]
+}

@@ -1,0 +1,2642 @@
+{
+  "coverage": {
+    "evaluated": 30,
+    "total": 30,
+    "fraction": 1,
+    "skipped": []
+  },
+  "overall": {
+    "tp": 82,
+    "fp": 43,
+    "fn": 130,
+    "precision": 0.656,
+    "recall": 0.3867924528301887,
+    "f1": 0.486646884272997,
+    "falsePositiveShare": 0.344
+  },
+  "perField": {
+    "bio": {
+      "tp": 21,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.9545454545454546,
+      "recall": 0.9545454545454546,
+      "f1": 0.9545454545454546,
+      "falsePositiveShare": 0.045454545454545456
+    },
+    "headline": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "falsePositiveShare": 0
+    },
+    "location": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 13,
+      "precision": 1,
+      "recall": 0.23529411764705882,
+      "f1": 0.38095238095238093,
+      "falsePositiveShare": 0
+    },
+    "experience": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1,
+      "recall": 0.6428571428571429,
+      "f1": 0.782608695652174,
+      "falsePositiveShare": 0
+    },
+    "skills": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "falsePositiveShare": 0
+    },
+    "credits": {
+      "tp": 19,
+      "fp": 42,
+      "fn": 103,
+      "precision": 0.3114754098360656,
+      "recall": 0.1557377049180328,
+      "f1": 0.20765027322404372,
+      "falsePositiveShare": 0.6885245901639344
+    },
+    "representation": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "falsePositiveShare": 0
+    },
+    "awards": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "falsePositiveShare": 0
+    }
+  },
+  "perCase": [
+    {
+      "id": "01-director-empty-profile",
+      "tags": [
+        "bio-only",
+        "third-person",
+        "empty-profile-use-case",
+        "award-missing-year",
+        "experience-no-dates"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "02-writer-first-person-missing-years",
+      "tags": [
+        "bio-only",
+        "first-person",
+        "missing-year"
+      ],
+      "notes": [
+        "\"Playwright\" is not a skill or credit."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "03-producer-resume-ep-vs-producer",
+      "tags": [
+        "resume",
+        "producer-vs-ep",
+        "experience-dates",
+        "skills-list"
+      ],
+      "notes": [
+        "Email and phone in the header are contact details, not profile fields."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "04-actor-bio-plus-credit-list",
+      "tags": [
+        "bio+credit-list",
+        "dedupe-across-inputs",
+        "acting-character-names",
+        "year-range"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 7,
+          "fn": 7,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 1
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "05-remake-same-title",
+      "tags": [
+        "bio-only",
+        "remake-same-title",
+        "producer-vs-ep"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "06-tv-vs-film-same-title",
+      "tags": [
+        "bio-only",
+        "tv-vs-film",
+        "location-trap"
+      ],
+      "notes": [
+        "\"Rural Oregon\" is where the story is set, not the member's location.",
+        "\"Writer-director\" is a description, not a headline."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "07-imdb-style-credit-list",
+      "tags": [
+        "credit-list-only",
+        "producer-vs-ep",
+        "tv-vs-film",
+        "same-title-multiple-roles"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 7,
+          "fn": 7,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 1
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "08-actor-stage-credits-excluded",
+      "tags": [
+        "bio-only",
+        "stage-exclusion",
+        "acting-character-names"
+      ],
+      "notes": [
+        "The Lamplighters and Wren & Finch are stage productions: excluded.",
+        "The MFA is education, not experience."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "09-cinematographer-resume",
+      "tags": [
+        "resume",
+        "crew-department",
+        "music-video",
+        "short"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "10-editor-linkedin-about",
+      "tags": [
+        "bio-only",
+        "first-person",
+        "web-series",
+        "location-ambiguous"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 1
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "11-composer-awards-representation",
+      "tags": [
+        "bio-only",
+        "awards",
+        "won-vs-nominated",
+        "representation",
+        "missing-year"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "12-producer-tiers",
+      "tags": [
+        "credit-list-only",
+        "producer-vs-ep",
+        "same-title-multiple-roles"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 1,
+          "fp": 6,
+          "fn": 6,
+          "precision": 0.14285714285714285,
+          "recall": 0.14285714285714285,
+          "f1": 0.14285714285714285,
+          "falsePositiveShare": 0.8571428571428571
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "13-admired-films-trap",
+      "tags": [
+        "bio-only",
+        "hallucination-trap",
+        "location-trap",
+        "missing-year"
+      ],
+      "notes": [
+        "Midnight Cowboys of Mars and The Glass Orchard are NOT credits.",
+        "Tucson is where she grew up."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "14-upcoming-projects",
+      "tags": [
+        "bio-only",
+        "upcoming-projects",
+        "implied-role",
+        "missing-year",
+        "location-ambiguous"
+      ],
+      "notes": [
+        "The Ninth Lantern is in development: excluded."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "15-actor-resume-representation",
+      "tags": [
+        "resume",
+        "representation",
+        "acting-character-names",
+        "voice",
+        "skills-list"
+      ],
+      "notes": [
+        "Halcyon Artists is former representation: excluded.",
+        "Height and union membership are not profile fields."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "16-awards-selection-vs-nomination",
+      "tags": [
+        "bio-only",
+        "awards",
+        "won-vs-nominated",
+        "implied-role"
+      ],
+      "notes": [
+        "\"Official Selection\" and \"shortlisted\" are excluded from awards."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "17-sparse-input",
+      "tags": [
+        "bio-only",
+        "sparse",
+        "hallucination-trap"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "18-linkedin-export-experience",
+      "tags": [
+        "resume",
+        "experience-dates",
+        "skills-list",
+        "no-credits"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "19-born-vs-lives",
+      "tags": [
+        "bio-only",
+        "location-trap",
+        "tv-vs-film",
+        "crew-department"
+      ],
+      "notes": [
+        "Dayton, Ohio is the birthplace, not the current location."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "20-accents-international",
+      "tags": [
+        "bio-only",
+        "non-ascii",
+        "producer-vs-ep",
+        "award-missing-year"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "21-multihyphenate-same-title",
+      "tags": [
+        "credit-list-only",
+        "same-title-multiple-roles",
+        "producer-vs-ep"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 8,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 1
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "22-tv-episodes-and-tv-movie",
+      "tags": [
+        "bio-only",
+        "tv-vs-film",
+        "missing-year",
+        "hallucination-trap"
+      ],
+      "notes": [
+        "\"More than a dozen series\" must not produce invented credits."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "23-tabular-credit-list",
+      "tags": [
+        "credit-list-only",
+        "table-format",
+        "missing-year",
+        "crew-department"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 6,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 1
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "24-casting-resume-affiliations",
+      "tags": [
+        "resume",
+        "crew-department",
+        "experience-dates",
+        "skills-list"
+      ],
+      "notes": [
+        "Affiliations (CSA, DGC) are excluded."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "25-conflicting-years",
+      "tags": [
+        "bio+credit-list",
+        "conflict",
+        "dedupe-across-inputs",
+        "tv-vs-film"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 1
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "26-abbreviated-roles",
+      "tags": [
+        "credit-list-only",
+        "abbreviations",
+        "producer-vs-ep"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 6,
+          "fn": 6,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 1
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "27-press-kit-other-peoples-credits",
+      "tags": [
+        "bio-only",
+        "hallucination-trap",
+        "other-peoples-credits"
+      ],
+      "notes": [
+        "Northern Lights Café and the Fjordline prize belong to Hal Brennan, not the member."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "28-shorts-student-music-videos",
+      "tags": [
+        "bio-only",
+        "short",
+        "music-video"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "29-voice-and-uncredited",
+      "tags": [
+        "credit-list-only",
+        "voice",
+        "uncredited",
+        "acting-character-names"
+      ],
+      "notes": [],
+      "fields": {
+        "bio": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 4,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 1
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    },
+    {
+      "id": "30-populated-profile-gap-fill",
+      "tags": [
+        "bio-only",
+        "populated-profile-use-case",
+        "remake-same-title",
+        "producer-vs-ep",
+        "representation"
+      ],
+      "notes": [
+        "Overlaps with the existing mock profile are expected; the review screen handles them (Task 7)."
+      ],
+      "fields": {
+        "bio": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "falsePositiveShare": 0
+        },
+        "headline": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "location": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "experience": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "skills": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "credits": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "representation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        },
+        "awards": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "falsePositiveShare": 0
+        }
+      }
+    }
+  ],
+  "unsupportedSourceClaims": {
+    "status": "not assessed",
+    "count": null
+  }
+}
